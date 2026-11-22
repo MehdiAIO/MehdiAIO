@@ -1,9 +1,8 @@
 <div align="center">
 
-# Data Scientist 📊
+# Data & ML Engineer 📊
 
 <div>
-  <h3>Data Scientist & Machine Learning Engineer</h3>
   <p>📍 Based in Morocco</p>
 </div>
 
