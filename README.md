@@ -1,6 +1,6 @@
 <div align="center">
 
-# Data & ML Engineer 📊
+# Data & ML Engineer
 
 <div>
   <p>📍 Based in Morocco</p>
