@@ -80,32 +80,6 @@
 
 ---
 
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=MehdiAIO&theme=algolia&no-frame=true&no-bg=true&column=4&margin-w=10" width="90%"/>
-
-</div>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MehdiAIO&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MehdiAIO&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<br/>
-
-<img width="90%" src="https://streak-stats.demolab.com?user=MehdiAIO&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
 ## 📈 Contribution Activity
 
 <div align="center">
