@@ -6,8 +6,6 @@
   <p>📍 Based in Morocco</p>
 </div>
 
-[![Portfolio](https://img.shields.io/badge/🚀_Portfolio-Visit_Now-FF4444?style=for-the-badge&logo=vercel&logoColor=white)](https://mehdiaio.vercel.app/)
-
 </div>
 
 ## ⚡ Technologies & Tools
